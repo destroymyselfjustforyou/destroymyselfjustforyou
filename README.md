@@ -46,9 +46,9 @@
 <br>
 <br>
 <br>
-<br>
 <p align="center">
 suguruㅤgetoㅤyumeshipper<br>
 (ㅤ25ㅤ/ㅤ12ㅤ/ㅤ2025ㅤ)<br>
 hypersharingㅤ( ｡· ⩊ ·｡ )
 </p> 
+<br>
