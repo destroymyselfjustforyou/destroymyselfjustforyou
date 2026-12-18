@@ -1,3 +1,54 @@
 <p align="center">
-    <img width="300" src="https://files.catbox.moe/wox2sn.png"" alt="gego forever">
+    <img width="280" src="https://files.catbox.moe/wox2sn.png"" alt="gego forever">
 </p>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<p align="center">
+suguruㅤgetoㅤyumeshipper<br>
+(ㅤ25ㅤ/ㅤ12ㅤ/ㅤ2025ㅤ)<br>
+hypersharingㅤ( ｡· ⩊ ·｡ )
+</p> 
